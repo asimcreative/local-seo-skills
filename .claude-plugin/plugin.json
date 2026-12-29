@@ -1,0 +1,22 @@
+{
+  "name": "local-seo-skills",
+  "version": "1.0.0",
+  "description": "Local businesses that want to be found on the map, trusted in reviews and chosen nearby. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/local-seo-skills/",
+  "repository": "https://github.com/asimcreative/local-seo-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "local-seo",
+    "seo",
+    "google-business-profile"
+  ]
+}

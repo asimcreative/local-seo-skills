@@ -1,0 +1,27 @@
+{
+  "name": "local-seo-skills",
+  "title": "Local SEO Skills",
+  "headline": "local businesses that want to be found on the map, trusted in reviews and chosen nearby",
+  "description": "Agent skills for local SEO: profiles, citations, reviews and map ranks",
+  "intro": "Local SEO Skills is a free, open-source collection of 17 agent skills for business profiles, local citations, reviews, map rankings and pages for each service area. Each skill is a SKILL.md file that teaches an AI agent one local search job step by step, inside platform rules, and asks the owner before anything is published or sent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For owners of shops, clinics, restaurants and trade businesses, and for the freelancers and agencies who look after their local search. You get clear steps for setting up and auditing a business profile, keeping name, address and phone consistent, building citations and local links, asking for and replying to reviews, reporting map spam, recovering a suspended listing, writing area and branch pages, adding local business schema, tracking map rankings on a grid and reporting results honestly.",
+  "accent": "#1f5f3a",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "local-seo", "seo", "google-business-profile", "google-maps", "local-citations", "online-reviews", "review-management", "map-pack", "local-search", "schema-org", "small-business", "location-pages", "nap-consistency"],
+  "tryFirst": [
+    { "problem": "My shop does not show up on the map when people search for my service nearby", "skill": "business-profile-audit" },
+    { "problem": "A customer left an angry one-star review and I do not know how to reply", "skill": "review-response-writing" },
+    { "problem": "My Google Business Profile was suspended and the phone stopped ringing", "skill": "profile-suspension-recovery" },
+    { "problem": "I want to show up in the towns around me without making spammy city pages", "skill": "service-area-pages" },
+    { "problem": "I want to know where I really rank on the map, not just from my office", "skill": "local-rank-tracking" },
+    { "problem": "We are moving to a new address and I do not want to lose our reviews", "skill": "business-move-or-rebrand" }
+  ],
+  "faq": [
+    { "q": "What is local SEO?", "a": "Local SEO is the work of helping a business appear when people nearby search for what it offers, mainly in the map results and the local listings. It covers the business profile, consistent name, address and phone across the web, reviews, local links and website pages for each place the business serves." },
+    { "q": "What decides who ranks in the map pack?", "a": "Search engines say local results mainly depend on relevance, distance and prominence. Relevance is how well the profile matches the search, distance is how far the business is from the searcher or the place named, and prominence is how well known the business is, shown by reviews, links and mentions." },
+    { "q": "Can I use my home address for a service area business?", "a": "Usually you can verify a service area business at a home address, but if you do not serve customers there you should hide the address and list the areas you serve instead. Platform rules change, so check the current guidelines for your platform." },
+    { "q": "Is it allowed to offer a discount for reviews?", "a": "Major review platforms forbid rewards for reviews, and in several countries consumer law treats rewarded or fake reviews as deceptive. Ask every customer the same way, without incentives, and check the current rule in your country." },
+    { "q": "Should I make a page for every city I serve?", "a": "Only for areas where you can say something specific and useful, such as real jobs, reviews and local details. Pages that only swap the town name are treated as doorway pages and rarely rank, so smaller areas are better listed on one areas-served page." },
+    { "q": "Does LocalBusiness schema improve map rankings?", "a": "Structured data states your business facts in a form search engines read reliably, but it is not a ranking shortcut and does not by itself put you in the map pack. Keep it accurate and matching the page, and avoid marking up reviews about your own business." }
+  ]
+}

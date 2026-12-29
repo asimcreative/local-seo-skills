@@ -1,0 +1,16 @@
+{
+  "name": "local-seo-skills",
+  "description": "Local businesses that want to be found on the map, trusted in reviews and chosen nearby. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "local-seo-skills",
+      "source": "./",
+      "description": "Local businesses that want to be found on the map, trusted in reviews and chosen nearby. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}
