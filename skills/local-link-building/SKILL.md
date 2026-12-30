@@ -1,10 +1,10 @@
 ---
 name: local-link-building
-description: Finds and earns links and mentions from real local sources such as suppliers, trade bodies, sponsorships, community events, local news and partner businesses, with outreach messages that respect consent, and steers away from paid link schemes. Use when someone asks for "local backlinks", "local link building", "how to get links for a small business", "sponsorship links", "local PR", or "get featured in local news".
+description: Finds and earns backlinks and mentions from real local sources such as suppliers, trade bodies, sponsorships, community events, local news and partner businesses, with short outreach emails that respect consent and anti-spam law, and steers away from paid link schemes. Use when someone asks for "local backlinks", "local link building", "how to get backlinks for a small business", "sponsorship links", "local PR", "unlinked brand mentions" or "get featured in local news".
 license: MIT
 ---
 
-# Local Link Building
+# Local Link Building for Small Businesses
 
 For a local business, a handful of links from the town's own websites is worth more than hundreds from unrelated sites. The best local links come from things the business already does: the suppliers it buys from, the trade body it belongs to, the youth team it sponsors, the charity event it helps with. This skill turns those relationships into links and mentions, and keeps the work clear of schemes that search engines penalise.
 
@@ -58,7 +58,7 @@ Sam, Northside Plumbing
 ```text
 Subject: Story idea: frozen pipes before the cold snap
 
-Hi Priya, with the forecast for next week, we can share five practical steps residents can take to avoid burst pipes, and an engineer is available for a quick interview. We fixed a lot of these last winter in the town.
+Hi Priya, with the forecast for next week, we can share five practical steps residents can take to avoid burst pipes, and an engineer is available for a quick interview. [One true line from the business's own records, for example how many burst pipe calls came in last winter.]
 Sam, Northside Plumbing, [phone]
 ```
 
@@ -69,7 +69,7 @@ Outreach by email to businesses and journalists is still covered by anti-spam an
 - Buying links, link packages, or "guest posts" on sites that sell placement. Search engine spam policies treat links bought to manipulate rankings as a violation.
 - Link swaps arranged only for rankings, and private blog networks.
 - Directory blasts and comment spam.
-- Asking a sponsored group to hide a paid link as editorial. Sponsored links should be marked as such when required by the search engine's guidelines; the value of a sponsorship is the relationship and the local visibility, not a manipulated link.
+- Asking a sponsored group to hide a paid link as editorial. Major search engines ask that links given in return for money or goods carry a `rel="sponsored"` or `rel="nofollow"` attribute; check the current guidance. A sponsor link marked that way still brings visitors and local visibility, which is the real value of a sponsorship.
 
 ## Ask before acting
 

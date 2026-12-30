@@ -1,10 +1,10 @@
 ---
 name: business-profile-setup
-description: Creates or claims a business profile on a map and search platform, picks the right business type (storefront, service area or hybrid), chooses the primary category, enters a clean name, address and phone, and gets through verification without tripping suspension rules. Use when someone says "set up my Google Business Profile", "claim my business on maps", "my shop is not on the map", "verify my listing", or "should I show my address".
+description: Creates or claims a business profile on Google Maps or another map platform, picks the right business type (storefront, service area or hybrid), chooses the primary category, enters a clean name, address and phone, and prepares for verification, including video verification, without breaking the platform rules. Use when someone says "set up my Google Business Profile", "claim my business on Google Maps", "add my business to Google", "my shop is not on the map", "verify my listing", "video verification failed" or "should I show my home address".
 license: MIT
 ---
 
-# Business Profile Setup
+# Set Up, Claim and Verify a Google Business Profile
 
 A business profile is the listing that shows in the map results and the local panel when someone searches for a business or a service nearby. Getting the first setup right matters more than any later tweak, because wrong choices here (a stuffed name, a fake address, the wrong business type) are the most common reasons listings get suspended. This skill walks the agent through a clean setup. The examples name Google Business Profile because it is the largest, but the same steps apply to other map platforms such as Bing Places and Apple Business Connect.
 
@@ -59,13 +59,13 @@ Example: a business that mainly fixes boilers and also installs bathrooms might 
 
 ## Verification
 
-The platform decides the method; the user cannot always pick. Methods include a postcard with a code, a phone or text code, email, or a recorded video showing the location. Help the user prepare for the video case, because it is the one that fails most often:
+The platform decides the method; the user cannot always pick. Methods include a postcard with a code, a phone or text code, email, or a recorded video showing the location. Help the user prepare for the video case, because it is the one people most often get wrong. Read the platform's current video instructions first; what they ask for changes. Typical requests:
 
 - Show the street sign or a nearby landmark, then the outside of the building with the business name on it.
 - Show the inside: equipment, stock or workspace that proves the business operates there.
 - Show proof of management, such as unlocking the door or opening the till or the office.
 - For a service area business, show a branded vehicle or tools and business documents.
-- Record in one continuous take. Do not edit.
+- Record in one continuous take, without edits or cuts, as the platform asks.
 
 Do not change the name, address or category during verification. Changes at that stage often restart the review.
 

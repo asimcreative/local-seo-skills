@@ -1,10 +1,10 @@
 ---
 name: local-citation-building
-description: Plans and tracks new local citations (business listings on directories, trade sites and local organisations) by choosing the sources that customers really use in that country and trade, preparing one consistent listing kit, and submitting in a sensible order without paying for junk directories. Use when someone asks to "build citations", "submit my business to directories", "which directories should I list on", "local listings for a new business", or "citation building service".
+description: Plans and tracks new local citations (business listings on directories, review sites, trade bodies and local organisations) by choosing the sources customers really use in that country and trade, preparing one consistent listing kit, and submitting in a sensible order without paying for junk directories. Use when someone asks to "build citations", "submit my business to directories", "which directories should I list on", "best local business directories", "local listings for a new business" or whether a "citation building service" is worth it.
 license: MIT
 ---
 
-# Local Citation Building
+# Local Citation Building: Which Business Directories to List On
 
 A citation is any mention of the business name with its address or phone. New businesses have almost none, and the map platform has little to confirm the business is real and where it is. A modest set of good citations helps; hundreds of low-quality ones do not. This skill picks the right sources for the user's country and trade and keeps the work organised.
 

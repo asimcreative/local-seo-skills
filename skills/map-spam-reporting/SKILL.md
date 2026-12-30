@@ -1,10 +1,10 @@
 ---
 name: map-spam-reporting
-description: Documents and reports map spam through the platform's official channels, including fake reviews on the user's own profile, competitor listings with keyword-stuffed names, fake addresses, lead-generation listings and unwanted public edits, with evidence that reviewers can act on. Use when someone says "remove fake reviews", "competitor has a fake listing", "report spam on Google Maps", "someone keeps editing my listing", or "a business uses keywords in its name".
+description: Documents and reports map spam through the platform's official channels, including fake reviews on the user's own profile, competitor listings with keyword-stuffed names, fake addresses, lead-generation listings and unwanted public edits, with evidence reviewers can act on and no false reports. Use when someone says "remove fake reviews", "report a fake Google review", "competitor has a fake listing", "report spam on Google Maps", "someone keeps editing my listing" or "a business uses keywords in its name".
 license: MIT
 ---
 
-# Map Spam Reporting
+# Report Fake Listings and Fake Reviews on Google Maps
 
 Map results are full of listings that break the rules: names stuffed with keywords, offices that do not exist, the same locksmith listed twenty times, and reviews written by people who were never customers. Reporting them through official channels is fair and lawful, and it can change the results. Doing it badly (vague reports, angry messages, mass flagging) wastes time. This skill helps the user report real violations with evidence. It is for protecting a business, never for attacking a competitor that is following the rules.
 
@@ -43,7 +43,7 @@ From quickest to strongest; the names of the tools vary by platform, so look the
 1. **Suggest an edit** on the public listing, for a wrong name or a closed business. Fast, but often reverted.
 2. **Flag the review** from the owner dashboard or the review itself, choosing the closest policy reason.
 3. **The review management or appeal tool** in the owner dashboard, to see the status of flagged reviews and appeal a decision.
-4. **The formal spam or business redress complaint form**, for fake listings and networks. Attach the evidence table.
+4. **The formal spam or business redressal complaint form**, for fake listings and networks. Attach the evidence table.
 5. **Platform support or the public help community**, where volunteers and staff sometimes escalate well-documented cases.
 
 Report each violation once, clearly. Mass flagging from many accounts can be treated as abuse.
