@@ -1,10 +1,10 @@
 ---
 name: business-profile-audit
-description: Audits an existing business profile on the map field by field (categories, services, description, photos, attributes, hours, posts, questions and the website link), scores each gap by impact and writes a ranked fix list. Use when someone asks to "optimize my Google Business Profile", "audit my GBP", "why am I not in the map pack", "improve my maps listing", or has a profile that gets few calls or direction requests.
+description: Audits an existing Google Business Profile or other map listing field by field (primary and secondary categories, name, services, description, photos, attributes, hours, posts and the website link), rates each gap by impact and effort and writes a ranked fix list for the owner to approve. Use when someone asks to "optimize my Google Business Profile", "audit my GBP", "why am I not in the map pack", "why is my business not showing on Google Maps", "improve my maps listing", or has a profile that gets few calls or direction requests.
 license: MIT
 ---
 
-# Business Profile Audit
+# Google Business Profile Audit and Optimization Checklist
 
 Most live profiles are half filled in. The owner set them up years ago, a few fields are blank, the category was a guess and the photos are old. This skill reviews a profile like a careful local search consultant would and returns a short list of fixes in priority order, with the reason for each. The agent does the review and drafts the changes. The owner approves and makes them.
 
@@ -19,7 +19,7 @@ Most live profiles are half filled in. The owner set them up years ago, a few fi
 
 Work top to bottom. The first items move results; the last items mainly help people who already found the listing decide to call.
 
-**1. Primary category.** Is it the most specific category for the main revenue line? Compare with the leaders for the main phrase. A wrong primary category is the single most common reason a solid business does not appear for its core search.
+**1. Primary category.** Is it the most specific category for the main revenue line? Compare with the leaders for the main phrase. A wrong or too general primary category is a frequent reason a solid business does not appear for its core search, and it is the cheapest fix to test.
 
 **2. Secondary categories.** Each should be a real service line. Remove any that are not. Add missing ones that the business really offers.
 
@@ -39,7 +39,7 @@ Work top to bottom. The first items move results; the last items mainly help peo
 
 **10. Attributes.** Accessibility, payment types, ownership attributes and amenities that are true. Ask the owner about each; do not guess.
 
-**11. Questions and answers, if the platform shows them.** Anyone can ask and anyone can answer. Look for wrong answers from strangers. Draft correct answers for the owner to post.
+**11. Questions and answers, if the platform still shows them.** Platforms have changed or removed public question features over time, so check what the live listing shows today. Where they exist, anyone can ask and anyone can answer: look for wrong answers from strangers and draft correct ones for the owner to post.
 
 **12. Posts and updates.** Offers, events and news. They will not rescue a weak profile, but stale posts from years ago look abandoned.
 

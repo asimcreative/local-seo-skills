@@ -1,10 +1,10 @@
 ---
 name: local-keyword-research
-description: Finds the phrases people use to search for a local service, including explicit town and district modifiers, "near me" searches and implied local intent, then groups them into a service by area matrix that decides the profile categories, the website pages and the rank tracking list. Use when someone asks for "local keyword research", "what do people search for my service in my city", "near me keywords", "keywords for my plumbing business", or "which towns should I target".
+description: Finds the phrases people use to search for a local service, including town and district names, "near me" searches and implied local intent, then groups them into a service by area matrix that decides the profile categories, the website pages and the rank tracking list. Use when someone asks for "local keyword research", "what do people search for my service in my city", "near me keywords", "keywords for my plumbing business", "local SEO keywords" or "which towns should I target".
 license: MIT
 ---
 
-# Local Keyword Research
+# Local Keyword Research for "Near Me" and City Searches
 
 Local search phrases are short and few, and small-area volume numbers from keyword tools are rough at best. The goal is not a list of hundreds of phrases. It is to learn the handful of ways customers name the service, which places they attach to it, and what each phrase expects to see. That shapes the profile categories, the services list, the pages and the rank tracking.
 
@@ -41,12 +41,12 @@ Phrases with "near me" rarely need the words "near me" on the page. They are ans
 Group phrases by service (rows) and place (columns). Each cell gets a decision.
 
 ```text
-|                       | Riverton (base)       | Oakfield             | Hillside        |
-|-----------------------|-----------------------|----------------------|-----------------|
+|                       | Riverton (base)        | Oakfield             | Hillside        |
+|-----------------------|------------------------|----------------------|-----------------|
 | Boiler repair         | Service page + profile | Area page            | Areas list only |
-| Boiler installation   | Service page          | Mention on area page | -               |
-| Emergency plumber     | Profile hours + page  | Area page            | -               |
-| Blocked drain         | Service page          | -                    | -               |
+| Boiler installation   | Service page           | Mention on area page | -               |
+| Emergency plumber     | Profile hours + page   | Area page            | -               |
+| Blocked drain         | Service page           | -                    | -               |
 ```
 
 From the matrix:

@@ -1,10 +1,10 @@
 ---
 name: review-request-plan
-description: Builds a steady, rule-abiding way to ask every real customer for a review, with the right moment, a short direct link, message templates for text, email, cards and in person, and a weekly count to watch, while avoiding review gating, rewards and fake reviews. Use when someone asks "how do I get more Google reviews", "review request message", "ask customers for reviews", "review link", or "our competitor has far more reviews".
+description: Builds a steady, rule-abiding way to ask every real customer for a review, with the right moment, a direct review link and QR code, message templates for text, email, cards and in person, and a weekly count to watch, while avoiding review gating, rewards for reviews and fake reviews. Use when someone asks "how do I get more Google reviews", "review request message template", "how to ask customers for reviews", "Google review link", or says "our competitor has far more reviews".
 license: MIT
 ---
 
-# Review Request Plan
+# How to Get More Google Reviews: A Review Request Plan That Follows the Rules
 
 Reviews affect both whether a local business shows up and whether people choose it. The businesses with many recent reviews rarely have a trick; they simply ask every customer, at the right moment, with a link that takes two taps. This skill sets that habit up and keeps it inside platform rules and consumer law.
 
@@ -13,9 +13,9 @@ Reviews affect both whether a local business shows up and whether people choose 
 Explain these to the user before writing any message. They are not optional.
 
 - **Ask everyone, not only happy customers.** Filtering customers first and sending only the satisfied ones to the review site is called review gating. Major platforms forbid it. A private feedback form is fine if every customer still gets the review link too.
-- **No rewards for reviews.** No discounts, prize draws, freebies or staff bonuses tied to customers leaving reviews. Many platforms forbid it, and in several countries consumer protection law treats paid or rewarded reviews as deceptive. Laws differ by country and change; ask where the user trades and tell them to check the current rule from the official regulator.
+- **No rewards for reviews.** No discounts, prize draws, freebies or staff bonuses tied to customers leaving reviews. Major platforms forbid it, and in several countries consumer protection law treats fake, paid or rewarded reviews as deceptive, with fines possible. Laws differ by country and change; ask where the user trades and tell them to check the current rule from the official regulator.
 - **No fake reviews.** No reviews from staff, family, friends posing as customers, or bought from a seller. No reviews written by the business for customers to post.
-- **No review stations.** Many platforms discourage asking customers to review on a device at the business premises; reviews from one location and device can be filtered.
+- **No review stations.** Some platforms tell businesses not to set up a device or kiosk at the premises for customers to review on, and reviews posted from one device or network can be filtered. Send the link to the customer's own phone instead.
 - **Regulated trades.** Health, legal and some financial services have extra rules about soliciting testimonials and about patient or client privacy. Ask the user's trade and have them check with their professional body.
 
 ## Find the right moment

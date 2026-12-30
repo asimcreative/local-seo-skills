@@ -1,10 +1,10 @@
 ---
 name: business-move-or-rebrand
-description: Plans a change of address, phone number or business name, or a closure, across the map profile, website, structured data, citations and customers, in an order that keeps reviews and rankings and avoids duplicate listings or a suspension. Use when someone says "we are moving to a new address", "changing our business name", "new phone number on Google", "update my listing after relocation", "rebrand local SEO", or "close a location".
+description: Plans a change of address, phone number or business name, a sale or a closure across the Google Business Profile and other map listings, the website, schema, citations and customers, in an order that keeps reviews and rankings and avoids duplicate listings or a suspension. Use when someone says "we are moving to a new address", "change business address on Google Maps", "changing our business name", "new phone number on Google", "update my listing after relocation", "rebrand local SEO", "transfer Google Business Profile to new owner" or "mark business permanently closed".
 license: MIT
 ---
 
-# Business Move or Rebrand
+# Move, Rebrand or Close a Local Business Without Losing Reviews and Rankings
 
 A move, a new number or a new name touches every place the business is listed. Done in a rush, it creates duplicate listings, strands reviews on an old profile, and can trigger a suspension because the profile changed many things at once. Done in order, most of the history carries over. This skill builds the plan and the checklist.
 

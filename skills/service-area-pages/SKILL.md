@@ -1,10 +1,10 @@
 ---
 name: service-area-pages
-description: Plans and writes website pages for each town or district a business serves, choosing which areas deserve a page, giving each page facts, proof and details unique to that place, and avoiding thin copy-and-swap doorway pages that search engines treat as spam. Use when someone asks for "city pages", "service area pages", "location landing pages for each suburb", "pages for every town we cover", or "how do I rank in nearby towns".
+description: Plans and writes website pages for each town or district a service area business covers, choosing which areas deserve a page, giving each page facts, proof and details unique to that place, and avoiding thin copy-and-swap doorway pages that search engines treat as spam. Use when someone asks for "city pages", "service area pages", "location landing pages for each suburb", "pages for every town we cover", "are city pages doorway pages" or "how do I rank in nearby towns".
 license: MIT
 ---
 
-# Service Area Pages
+# Service Area Pages and City Pages That Are Not Doorway Pages
 
 A business that travels to customers often wants to show up in the towns around its base. The common shortcut is to clone one page fifty times and swap the town name. Search engine spam policies describe this pattern as doorway pages, and those pages rarely rank or convert. This skill builds fewer, better pages, each one useful to a person in that area.
 

@@ -1,10 +1,10 @@
 ---
 name: location-pages
-description: Builds the website side of a multi-location business, with one strong page per real branch, a store locator that search engines can crawl, matching details between each page and its map profile, and a plan for opening, moving or closing branches. Use when someone asks for "location pages", "store locator SEO", "pages for each branch", "multi-location SEO", or "which page should each Google profile link to".
+description: Builds the website side of a multi-location business, with one strong page per real branch, a store locator that search engines can crawl, details that match each branch page and its map profile, and a plan for opening, moving or closing branches. Use when someone asks for "location pages", "store locator SEO", "pages for each branch", "multi-location SEO", "local landing pages for each store" or "which page should each Google profile link to".
 license: MIT
 ---
 
-# Location Pages
+# Location Pages and Store Locator SEO for Multi-Location Businesses
 
 A business with several branches needs one page for each real place customers visit, and each map profile should link to its own page. When every profile links to the home page, the search engine has weaker signals for each branch, and customers land somewhere generic. This skill sets up the location pages, the locator that holds them, and the habits that keep them correct as branches change.
 
@@ -19,7 +19,7 @@ Build one master table before any page work. It becomes the single source for pa
 | 002 | Oakfield Retail Pk  | Unit 3, Oakfield RP     | 01234 222222 | Mon-Sun 10-20   | B. Lee  | ...         | /locations/oakfield/     | open   |
 ```
 
-Ask who keeps this table up to date, and how branch managers report changes such as new hours. Stale branch data is the most common multi-location failure.
+Ask who keeps this table up to date, and how branch managers report changes such as new hours. Stale branch data (old hours, a moved manager's number, a closed branch still live) is where multi-location setups usually go wrong.
 
 ## URL and site structure
 

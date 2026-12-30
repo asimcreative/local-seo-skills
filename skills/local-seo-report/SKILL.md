@@ -1,10 +1,10 @@
 ---
 name: local-seo-report
-description: Produces a monthly local search report an owner can read in five minutes, joining map profile performance (calls, direction requests, website clicks, search terms), website visits from the profile, rank grid results and reviews, with changes explained against a log of what was done. Use when someone asks for a "local SEO report", "monthly GBP report", "how is my Google profile performing", "map listing analytics", or "show the client results".
+description: Produces a one-page monthly local SEO report an owner can read in five minutes, joining Google Business Profile performance (calls, direction requests, website clicks, search terms), website visits from the profile, rank grid results and reviews, with every change checked against a log of the work done. Use when someone asks for a "local SEO report", "monthly GBP report", "Google Business Profile insights", "how is my Google profile performing", "local SEO report template" or wants to "show the client results".
 license: MIT
 ---
 
-# Local SEO Report
+# Monthly Local SEO Report for a Google Business Profile
 
 Owners do not want twenty charts. They want to know whether the phone rang more, whether the work done last month helped, and what happens next. This skill builds a short report from the sources that exist, explains changes honestly, and flags data limits instead of hiding them.
 

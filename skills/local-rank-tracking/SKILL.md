@@ -1,10 +1,10 @@
 ---
 name: local-rank-tracking
-description: Sets up honest map ranking measurement using a grid of points around the business, the right keywords, a fixed schedule and clear metrics such as average rank and share of points in the top three, then explains what the numbers can and cannot show. Use when someone asks "where do I rank on Google Maps", "local rank tracking", "geo grid report", "why do I rank in one street but not the next", or "my rank changes every time I search".
+description: Sets up honest map ranking measurement with a geo grid of points around the business, the right keywords, a fixed schedule and clear metrics such as average rank and share of grid points in the top three, includes a small script that lists grid coordinates, and explains what the numbers can and cannot show. Use when someone asks "where do I rank on Google Maps", "local rank tracking", "geo grid rank tracker", "map pack ranking report", "why do I rank in one street but not the next" or "my rank changes every time I search".
 license: MIT
 ---
 
-# Local Rank Tracking
+# Local Rank Tracking With a Google Maps Geo Grid
 
 There is no single map ranking. The list a person sees depends heavily on where they stand when they search. A business can be first at its own door and absent two kilometres away. Searching once from the office and reporting "we are number one" misleads the owner. This skill measures rank across an area in a way that can be repeated and compared month to month.
 
@@ -43,15 +43,20 @@ This small script lists grid point coordinates for any centre, spacing and size:
 
 ```js
 // grid.mjs: node grid.mjs 51.5007 -0.1246 1 7   (lat lng spacingKm size)
+// Prints row,col,lat,lng. Row 0 is the north edge, col 0 the west edge.
 const [lat, lng, km, size] = process.argv.slice(2).map(Number);
-const half = Math.floor(size / 2);
-const kmPerDegLat = 111.32;
+if (![lat, lng, km, size].every(Number.isFinite) || km <= 0 || size < 1 || size % 2 === 0) {
+  console.error('Usage: node grid.mjs lat lng spacingKm size (size must be odd, e.g. 7)');
+  process.exit(1);
+}
+const half = (size - 1) / 2;
+const kmPerDegLat = 111.13; // close enough at any latitude for a rank grid
 const kmPerDegLng = 111.32 * Math.cos((lat * Math.PI) / 180);
-for (let row = -half; row <= half; row++) {
-  for (let col = -half; col <= half; col++) {
-    const pLat = lat + (row * km) / kmPerDegLat;
-    const pLng = lng + (col * km) / kmPerDegLng;
-    console.log(`${row + half},${col + half},${pLat.toFixed(6)},${pLng.toFixed(6)}`);
+for (let row = 0; row < size; row++) {
+  for (let col = 0; col < size; col++) {
+    const pLat = lat + ((half - row) * km) / kmPerDegLat;
+    const pLng = lng + ((col - half) * km) / kmPerDegLng;
+    console.log(`${row},${col},${pLat.toFixed(6)},${pLng.toFixed(6)}`);
   }
 }
 ```
@@ -65,13 +70,13 @@ for (let row = -half; row <= half; row++) {
 
 ## The metrics to report
 
-- **Average rank across the grid**, counting "not found in the top 20" as 21 so missing points pull the average down honestly.
+- **Average rank across the grid**, counting "not found in the top 20" as 21, so missing points make the average worse instead of vanishing from it. Say which cap the tool uses, since tools differ.
 - **Share of points in the top 3.** This is close to "how much of the area sees us in the map pack".
 - **Share of points found at all.**
 - **A heat map** of the grid, green to red, so the owner sees where they are strong.
 - The same metrics for each tracked competitor.
 
-Example with hypothetical numbers: 49 points, top 3 at 12 of them, found at 40. Top 3 share = 12 / 49 = 24%. Report it like that, not as "we rank number one".
+Example with hypothetical numbers: a 7 x 7 grid has 49 points. The business is in the top 3 at 12 of them and found at 40. Top 3 share = 12 / 49 = 24%. Found share = 40 / 49 = 82%. Report it like that, not as "we rank number one".
 
 ## Read the results carefully
 
@@ -82,4 +87,4 @@ Example with hypothetical numbers: 49 points, top 3 at 12 of them, found at 40. 
 
 ## Before spending
 
-Grid tools charge per scan or per keyword. Estimate the monthly cost (phrases times grid points times runs) and show it to the user before signing up for anything.
+Grid tools price in different ways: per scan, per keyword, per grid point or by monthly plan. Read the current price page, estimate the monthly use (phrases times grid points times runs per month; 10 phrases on a 7 x 7 grid run weekly is 10 x 49 x 4 = 1,960 point checks) and show the cost to the user. Sign up or pay for nothing without their OK.

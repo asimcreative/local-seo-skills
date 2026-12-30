@@ -1,10 +1,10 @@
 ---
 name: nap-consistency-audit
-description: Finds every place online that lists a business's name, address and phone (NAP), records each variation in a sheet, separates harmless format differences from real conflicts, and plans the corrections in the right order. Use when someone asks to "check my NAP", "fix inconsistent listings", "my old address still shows", "wrong phone number on directories", or "clean up citations after a move".
+description: Finds every place online that lists a business's name, address and phone (NAP), records each variation in an audit sheet, separates harmless format differences from real conflicts such as old phone numbers and duplicate listings, and plans the corrections in the right order. Use when someone asks to "check my NAP", "NAP consistency", "fix inconsistent business listings", "my old address still shows on Google", "wrong phone number on directories", or "clean up citations after a move".
 license: MIT
 ---
 
-# NAP Consistency Audit
+# NAP Consistency Audit: Fix Wrong Name, Address and Phone Listings
 
 Name, address and phone (NAP) appear on the business profile, the website, directories, social profiles, review sites and data providers. When they disagree, customers call dead numbers or drive to an old shop, and search engines are less sure which details are right. This skill finds the listings, sorts the problems by harm, and plans the fixes. It does not chase cosmetic differences that do not matter.
 
@@ -43,7 +43,7 @@ Some countries have data aggregators that feed many smaller directories. Ask the
 |-----------------|-------------|------------|---------------|-------------|--------------|-------------|----------------|
 | Main map        | ...         | yes        | yes           | yes         | owner        | yes         | none           |
 | Directory A     | ...         | yes        | old address   | old phone   | unclaimed    | no          | claim and fix  |
-| Trade body      | ...         | "Ltd" added | yes          | yes         | trade body   | n/a         | ignore         |
+| Trade body      | ...         | "Ltd" added| yes           | yes         | trade body   | n/a         | ignore         |
 | Review site B   | ...         | old name   | yes           | yes         | owner        | lost        | recover, fix   |
 ```
 
@@ -57,7 +57,7 @@ Fix these, in this order:
 4. **Wrong or old business name** after a rebrand.
 5. **Wrong website or hours.**
 
-Usually leave these alone: "Street" versus "St", "Suite 4" versus "#4", a phone written with or without spaces, a legal suffix such as "Ltd" on a formal register. Search engines read these as the same. Spending hours on them is the classic waste in citation work.
+Usually leave these alone: "Street" versus "St", "Suite 4" versus "#4", a phone written with or without spaces, a legal suffix such as "Ltd" on a formal register. Search engines generally match these as the same details. Spending hours on them is a classic waste in citation work; fix them only when you are already editing that listing for a real reason.
 
 ## Plan the fixes
 

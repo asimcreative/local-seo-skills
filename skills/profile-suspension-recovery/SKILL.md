@@ -1,10 +1,10 @@
 ---
 name: profile-suspension-recovery
-description: Works out why a business profile was suspended, disabled or hidden from the map, fixes the cause first, gathers the documents and photos reviewers ask for, and prepares a clear appeal through the platform's official process, without making a new duplicate listing. Use when someone says "my Google Business Profile is suspended", "listing disappeared from maps", "profile disabled", "appeal suspension", or "reinstatement request".
+description: Works out why a business profile was suspended, disabled or hidden from the map, fixes the cause first, gathers the documents and photos reviewers ask for, and prepares one clear appeal through the platform's official process, without making a new duplicate listing. Use when someone says "my Google Business Profile is suspended", "business disappeared from Google Maps", "profile disabled", "how to appeal a GBP suspension", or needs a "reinstatement request".
 license: MIT
 ---
 
-# Profile Suspension Recovery
+# Fix a Suspended Google Business Profile and Appeal the Suspension
 
 A suspended profile stops calls overnight, so owners panic and make it worse: they create a new listing, change everything at once, or send angry appeals with no proof. Recovery goes best in a fixed order: find the likely cause, fix it, collect evidence, appeal once with everything attached, then wait. This skill guides that process. It cannot promise reinstatement; the platform decides.
 
@@ -65,14 +65,14 @@ Then:
 
 1. Submit through the platform's official appeal or reinstatement form, signed in as the profile owner.
 2. Note the date and any case number.
-3. Appeal once. Multiple appeals can slow things down.
+3. Appeal once per decision. Repeat appeals on the same case are usually closed or slow it down; some appeal tools allow only one.
 4. Wait for the reply in the time the platform gives. Do not edit the profile while waiting, unless asked.
 
 ## Do not do these
 
 - Do not create a new listing for the same location. It can be flagged as a duplicate, it loses the old reviews, and it can end the chance of recovering the original.
 - Do not pay anyone who claims a private contact at the platform. That offer is a scam pattern.
-- Do not fake documents or photos. That is fraud, and it ends the business's standing with the platform for good.
+- Do not fake documents or photos. That is fraud, and it can get the business and its owner barred from the platform.
 
 ## If the appeal is declined
 

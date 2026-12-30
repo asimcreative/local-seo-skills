@@ -1,6 +1,6 @@
-# Local SEO Skills: 17 agent skills for local businesses that want to be found on the map, trusted in reviews and chosen nearby
+# Local SEO Skills: 17 agent skills for local SEO: setting up a Google Business Profile, ranking in the map pack, getting reviews and writing city pages
 
-**Local SEO Skills is a free, open-source collection of 17 agent skills for business profiles, local citations, reviews, map rankings and pages for each service area. Each skill is a SKILL.md file that teaches an AI agent one local search job step by step, inside platform rules, and asks the owner before anything is published or sent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
+**Local SEO Skills is a free, open-source collection of 17 agent skills for local SEO: setting up and optimizing a Google Business Profile, ranking in the Google Maps local pack, building citations, getting more reviews and replying to them, and writing location and service area pages. Each skill is a SKILL.md file that teaches an AI agent one local search job step by step, inside platform rules, and asks the owner before anything is published or sent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
 
 [![CI](https://github.com/asimcreative/local-seo-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/local-seo-skills/actions/workflows/ci.yml) [![Skills: 17](https://img.shields.io/badge/skills-17-0c6b4e.svg)](#all-17-skills) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -33,33 +33,33 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 
 | Skill | What it does |
 | --- | --- |
-| [business-move-or-rebrand](skills/business-move-or-rebrand/SKILL.md) | Plans a change of address, phone number or business name, or a closure, across the map profile, website, structured data, citations and customers, in an order that keeps reviews and rankings and avoids duplicate listings or a suspension. |
-| [business-profile-audit](skills/business-profile-audit/SKILL.md) | Audits an existing business profile on the map field by field (categories, services, description, photos, attributes, hours, posts, questions and the website link), scores each gap by impact and writes a ranked fix list. |
-| [business-profile-setup](skills/business-profile-setup/SKILL.md) | Creates or claims a business profile on a map and search platform, picks the right business type (storefront, service area or hybrid), chooses the primary category, enters a clean name, address and phone, and gets through verification without tripping suspension rules. |
-| [local-business-schema](skills/local-business-schema/SKILL.md) | Writes and checks LocalBusiness structured data in JSON-LD for a business or each branch, with the most specific type, address, geo point, hours, phone, service area and profile links, matching what the page shows, and without self-serving review markup. |
-| [local-citation-building](skills/local-citation-building/SKILL.md) | Plans and tracks new local citations (business listings on directories, trade sites and local organisations) by choosing the sources that customers really use in that country and trade, preparing one consistent listing kit, and submitting in a sensible order without paying for junk directories. |
-| [local-competitor-analysis](skills/local-competitor-analysis/SKILL.md) | Compares a business with the listings that beat it in the map pack for its key phrases, side by side on category, distance, reviews, profile completeness, website page, citations and links, then separates what can be closed from what cannot, such as a rival being closer to the searcher. |
-| [local-keyword-research](skills/local-keyword-research/SKILL.md) | Finds the phrases people use to search for a local service, including explicit town and district modifiers, "near me" searches and implied local intent, then groups them into a service by area matrix that decides the profile categories, the website pages and the rank tracking list. |
-| [local-link-building](skills/local-link-building/SKILL.md) | Finds and earns links and mentions from real local sources such as suppliers, trade bodies, sponsorships, community events, local news and partner businesses, with outreach messages that respect consent, and steers away from paid link schemes. |
-| [local-rank-tracking](skills/local-rank-tracking/SKILL.md) | Sets up honest map ranking measurement using a grid of points around the business, the right keywords, a fixed schedule and clear metrics such as average rank and share of points in the top three, then explains what the numbers can and cannot show. |
-| [local-seo-report](skills/local-seo-report/SKILL.md) | Produces a monthly local search report an owner can read in five minutes, joining map profile performance (calls, direction requests, website clicks, search terms), website visits from the profile, rank grid results and reviews, with changes explained against a log of what was done. |
-| [location-pages](skills/location-pages/SKILL.md) | Builds the website side of a multi-location business, with one strong page per real branch, a store locator that search engines can crawl, matching details between each page and its map profile, and a plan for opening, moving or closing branches. |
-| [map-spam-reporting](skills/map-spam-reporting/SKILL.md) | Documents and reports map spam through the platform's official channels, including fake reviews on the user's own profile, competitor listings with keyword-stuffed names, fake addresses, lead-generation listings and unwanted public edits, with evidence that reviewers can act on. |
-| [nap-consistency-audit](skills/nap-consistency-audit/SKILL.md) | Finds every place online that lists a business's name, address and phone (NAP), records each variation in a sheet, separates harmless format differences from real conflicts, and plans the corrections in the right order. |
-| [profile-suspension-recovery](skills/profile-suspension-recovery/SKILL.md) | Works out why a business profile was suspended, disabled or hidden from the map, fixes the cause first, gathers the documents and photos reviewers ask for, and prepares a clear appeal through the platform's official process, without making a new duplicate listing. |
-| [review-request-plan](skills/review-request-plan/SKILL.md) | Builds a steady, rule-abiding way to ask every real customer for a review, with the right moment, a short direct link, message templates for text, email, cards and in person, and a weekly count to watch, while avoiding review gating, rewards and fake reviews. |
-| [review-response-writing](skills/review-response-writing/SKILL.md) | Drafts public owner replies to customer reviews (glowing, mixed, angry, unfair or about a private matter) that thank, fix what can be fixed, protect customer privacy and read well to future customers, plus a triage order and a reply log. |
-| [service-area-pages](skills/service-area-pages/SKILL.md) | Plans and writes website pages for each town or district a business serves, choosing which areas deserve a page, giving each page facts, proof and details unique to that place, and avoiding thin copy-and-swap doorway pages that search engines treat as spam. |
+| [business-move-or-rebrand](skills/business-move-or-rebrand/SKILL.md) | Plans a change of address, phone number or business name, a sale or a closure across the Google Business Profile and other map listings, the website, schema, citations and customers, in an order that keeps reviews and rankings and avoids duplicate listings or a suspension. |
+| [business-profile-audit](skills/business-profile-audit/SKILL.md) | Audits an existing Google Business Profile or other map listing field by field (primary and secondary categories, name, services, description, photos, attributes, hours, posts and the website link), rates each gap by impact and effort and writes a ranked fix list for the owner to approve. |
+| [business-profile-setup](skills/business-profile-setup/SKILL.md) | Creates or claims a business profile on Google Maps or another map platform, picks the right business type (storefront, service area or hybrid), chooses the primary category, enters a clean name, address and phone, and prepares for verification, including video verification, without breaking the platform rules. |
+| [local-business-schema](skills/local-business-schema/SKILL.md) | Writes and checks LocalBusiness structured data in JSON-LD for a business or each branch, with the most specific schema.org type, address, geo coordinates, opening hours, phone, service area and sameAs profile links, all matching what the page shows, and without self-serving review stars. |
+| [local-citation-building](skills/local-citation-building/SKILL.md) | Plans and tracks new local citations (business listings on directories, review sites, trade bodies and local organisations) by choosing the sources customers really use in that country and trade, preparing one consistent listing kit, and submitting in a sensible order without paying for junk directories. |
+| [local-competitor-analysis](skills/local-competitor-analysis/SKILL.md) | Compares a business with the listings that beat it in the Google map pack for its key phrases, side by side on category, distance, reviews, profile completeness, website page, citations and links, then separates the gaps that can be closed from those that cannot, such as a rival being closer to the searcher. |
+| [local-keyword-research](skills/local-keyword-research/SKILL.md) | Finds the phrases people use to search for a local service, including town and district names, "near me" searches and implied local intent, then groups them into a service by area matrix that decides the profile categories, the website pages and the rank tracking list. |
+| [local-link-building](skills/local-link-building/SKILL.md) | Finds and earns backlinks and mentions from real local sources such as suppliers, trade bodies, sponsorships, community events, local news and partner businesses, with short outreach emails that respect consent and anti-spam law, and steers away from paid link schemes. |
+| [local-rank-tracking](skills/local-rank-tracking/SKILL.md) | Sets up honest map ranking measurement with a geo grid of points around the business, the right keywords, a fixed schedule and clear metrics such as average rank and share of grid points in the top three, includes a small script that lists grid coordinates, and explains what the numbers can and cannot show. |
+| [local-seo-report](skills/local-seo-report/SKILL.md) | Produces a one-page monthly local SEO report an owner can read in five minutes, joining Google Business Profile performance (calls, direction requests, website clicks, search terms), website visits from the profile, rank grid results and reviews, with every change checked against a log of the work done. |
+| [location-pages](skills/location-pages/SKILL.md) | Builds the website side of a multi-location business, with one strong page per real branch, a store locator that search engines can crawl, details that match each branch page and its map profile, and a plan for opening, moving or closing branches. |
+| [map-spam-reporting](skills/map-spam-reporting/SKILL.md) | Documents and reports map spam through the platform's official channels, including fake reviews on the user's own profile, competitor listings with keyword-stuffed names, fake addresses, lead-generation listings and unwanted public edits, with evidence reviewers can act on and no false reports. |
+| [nap-consistency-audit](skills/nap-consistency-audit/SKILL.md) | Finds every place online that lists a business's name, address and phone (NAP), records each variation in an audit sheet, separates harmless format differences from real conflicts such as old phone numbers and duplicate listings, and plans the corrections in the right order. |
+| [profile-suspension-recovery](skills/profile-suspension-recovery/SKILL.md) | Works out why a business profile was suspended, disabled or hidden from the map, fixes the cause first, gathers the documents and photos reviewers ask for, and prepares one clear appeal through the platform's official process, without making a new duplicate listing. |
+| [review-request-plan](skills/review-request-plan/SKILL.md) | Builds a steady, rule-abiding way to ask every real customer for a review, with the right moment, a direct review link and QR code, message templates for text, email, cards and in person, and a weekly count to watch, while avoiding review gating, rewards for reviews and fake reviews. |
+| [review-response-writing](skills/review-response-writing/SKILL.md) | Drafts public owner replies to customer reviews (glowing, mixed, angry, unfair, possibly fake or about a private matter) that thank, fix what can be fixed, protect customer privacy and read well to future customers, plus a triage order and a reply log. |
+| [service-area-pages](skills/service-area-pages/SKILL.md) | Plans and writes website pages for each town or district a service area business covers, choosing which areas deserve a page, giving each page facts, proof and details unique to that place, and avoiding thin copy-and-swap doorway pages that search engines treat as spam. |
 
 ## Good skills to try first
 
 | Your problem | Skill |
 | --- | --- |
-| My shop does not show up on the map when people search for my service nearby | [business-profile-audit](skills/business-profile-audit/SKILL.md) |
+| My business does not show up on Google Maps when people nearby search for what I do | [business-profile-audit](skills/business-profile-audit/SKILL.md) |
+| Our competitor has hundreds of Google reviews and we have twelve | [review-request-plan](skills/review-request-plan/SKILL.md) |
 | A customer left an angry one-star review and I do not know how to reply | [review-response-writing](skills/review-response-writing/SKILL.md) |
 | My Google Business Profile was suspended and the phone stopped ringing | [profile-suspension-recovery](skills/profile-suspension-recovery/SKILL.md) |
 | I want to show up in the towns around me without making spammy city pages | [service-area-pages](skills/service-area-pages/SKILL.md) |
-| I want to know where I really rank on the map, not just from my office | [local-rank-tracking](skills/local-rank-tracking/SKILL.md) |
 | We are moving to a new address and I do not want to lose our reviews | [business-move-or-rebrand](skills/business-move-or-rebrand/SKILL.md) |
 
 ## Who it is for
@@ -90,27 +90,27 @@ You can also name a skill yourself: "Use the business-profile-audit skill."
 
 ### What is local SEO?
 
-Local SEO is the work of helping a business appear when people nearby search for what it offers, mainly in the map results and the local listings. It covers the business profile, consistent name, address and phone across the web, reviews, local links and website pages for each place the business serves.
+Local SEO is the work of helping a business appear when people nearby search for what it offers, mainly in the map results and the local pack. It covers the business profile, consistent name, address and phone across the web, reviews, local links and website pages for each place the business serves.
 
-### What decides who ranks in the map pack?
+### How do I get my business to show up on Google Maps?
 
-Search engines say local results mainly depend on relevance, distance and prominence. Relevance is how well the profile matches the search, distance is how far the business is from the searcher or the place named, and prominence is how well known the business is, shown by reviews, links and mentions.
+Create or claim a Google Business Profile, verify it, choose the most specific primary category, and fill in real hours, services and photos. After that, consistent listings, steady reviews and a matching page on your website help, but people far from your location will still see closer businesses first.
 
-### Can I use my home address for a service area business?
+### What decides who ranks in the Google map pack?
 
-Usually you can verify a service area business at a home address, but if you do not serve customers there you should hide the address and list the areas you serve instead. Platform rules change, so check the current guidelines for your platform.
+Google says local results mainly depend on relevance, distance and prominence. Relevance is how well the profile matches the search, distance is how far the business is from the searcher or the place named, and prominence is how well known the business is, shown by reviews, links and mentions.
 
-### Is it allowed to offer a discount for reviews?
+### How do I get more Google reviews?
 
-Major review platforms forbid rewards for reviews, and in several countries consumer law treats rewarded or fake reviews as deceptive. Ask every customer the same way, without incentives, and check the current rule in your country.
+Ask every customer, at the moment the job is done, with a direct review link sent to their own phone or email. Do not offer discounts or gifts for reviews or ask only happy customers: platforms forbid it, and in several countries consumer law treats rewarded or fake reviews as deceptive.
 
-### Should I make a page for every city I serve?
+### Can I use my home address for a Google Business Profile?
 
-Only for areas where you can say something specific and useful, such as real jobs, reviews and local details. Pages that only swap the town name are treated as doorway pages and rarely rank, so smaller areas are better listed on one areas-served page.
+A service area business can usually verify at a home address, but if customers are not served there the address should be hidden and the areas served listed instead. Platform rules change, so check the current guidelines before you set it up.
 
-### Does LocalBusiness schema improve map rankings?
+### Why was my Google Business Profile suspended?
 
-Structured data states your business facts in a form search engines read reliably, but it is not a ranking shortcut and does not by itself put you in the map pack. Keep it accurate and matching the page, and avoid marking up reviews about your own business.
+Common causes are keywords added to the business name, an address that is a virtual office or mailbox, a hidden-address rule broken, or many edits at once. Fix the cause first, gather proof that the business is real, and submit one appeal through the official form instead of creating a new listing.
 
 ### What are agent skills?
 

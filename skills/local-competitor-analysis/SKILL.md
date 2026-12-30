@@ -1,10 +1,10 @@
 ---
 name: local-competitor-analysis
-description: Compares a business with the listings that beat it in the map pack for its key phrases, side by side on category, distance, reviews, profile completeness, website page, citations and links, then separates what can be closed from what cannot, such as a rival being closer to the searcher. Use when someone asks "why does my competitor rank above me", "local competitor analysis", "map pack competitors", "what are they doing that I'm not", or "compare my Google profile with others".
+description: Compares a business with the listings that beat it in the Google map pack for its key phrases, side by side on category, distance, reviews, profile completeness, website page, citations and links, then separates the gaps that can be closed from those that cannot, such as a rival being closer to the searcher. Use when someone asks "why does my competitor rank above me on Google Maps", "local competitor analysis", "map pack competitors", "what are they doing that I am not", or "compare my Google profile with others".
 license: MIT
 ---
 
-# Local Competitor Analysis
+# Local Competitor Analysis: Why a Rival Ranks Above You in the Map Pack
 
 When an owner asks why a rival ranks higher, the honest answer is usually a mix: the rival is closer to where people search, has a sharper category, has more recent reviews, and has a better page behind the profile. Some of these the owner can change and some they cannot. This skill finds the real gaps with evidence and gives a plan that focuses on the ones worth closing.
 
@@ -42,7 +42,7 @@ Use the public listing, the competitor's website and public tools only. Do not c
 | Years in business (if public)  |               |                |                |
 ```
 
-Review velocity (recent reviews) often tells more than the total count.
+Review velocity (recent reviews) can tell more than the total count: a rival with fewer reviews but a steady flow each month may be pulling ahead.
 
 ## Read the table
 

@@ -1,10 +1,10 @@
 ---
 name: local-business-schema
-description: Writes and checks LocalBusiness structured data in JSON-LD for a business or each branch, with the most specific type, address, geo point, hours, phone, service area and profile links, matching what the page shows, and without self-serving review markup. Use when someone asks for "local business schema", "LocalBusiness JSON-LD", "structured data for my shop", "schema for multiple locations", or "why is my schema not showing".
+description: Writes and checks LocalBusiness structured data in JSON-LD for a business or each branch, with the most specific schema.org type, address, geo coordinates, opening hours, phone, service area and sameAs profile links, all matching what the page shows, and without self-serving review stars. Use when someone asks for "local business schema", "LocalBusiness JSON-LD", "schema markup for my shop", "structured data for a service area business", "schema for multiple locations", or "why is my schema not showing".
 license: MIT
 ---
 
-# Local Business Schema
+# LocalBusiness Schema Markup (JSON-LD) for Local SEO
 
 Structured data tells search engines, in a fixed vocabulary, the facts a page already states: this is a dental clinic, here is its address, these are its hours. It does not make a business rank by itself, and search engines decide whether to show any rich display. It does remove doubt about the facts. This skill writes clean JSON-LD that matches the page and passes the validators.
 
@@ -15,7 +15,7 @@ Use the business's canonical details (the same block used for citations). For ea
 - Name exactly as on the sign.
 - The most specific type from the schema.org vocabulary. Browse the LocalBusiness subtypes (for example `Dentist`, `Plumber`, `Restaurant`, `AutoRepair`). If none fits, use `LocalBusiness`.
 - Street address, town, region, postcode, country code.
-- Latitude and longitude of the entrance, to at least five decimal places.
+- Latitude and longitude of the entrance, to at least five decimal places (five places is about one metre).
 - Phone in international format.
 - The page URL for this location, and a logo and photo URL.
 - Opening hours by day, plus special hours if published.
@@ -36,7 +36,7 @@ All details are made up.
   "telephone": "+44 1234 567890",
   "image": "https://example.com/images/riverton-front.jpg",
   "logo": "https://example.com/images/logo.png",
-  "priceRange": "$$",
+  "priceRange": "££",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Unit 4, 22 Mill Lane",
@@ -86,15 +86,15 @@ Place it in a `<script type="application/ld+json">` tag on the matching location
 - **Self-serving review stars.** Major search engines do not show review rich results for reviews a business collects about itself and marks up on its own site, for LocalBusiness and Organization types. Adding an `aggregateRating` for that purpose wastes effort and can count as misleading markup. Check the current search engine documentation before adding any review markup.
 - **Fake or keyword names.** The `name` is the real name, not "Best Dentist Riverton".
 - **Hidden address leaked.** A service area business that hides its address on the map should not expose it in code.
-- **Wrong hours format.** Use 24-hour `HH:MM`. Days left out read as closed. For overnight hours, holidays and one-off closures, follow the search engine's current guidance on hours.
+- **Wrong hours format.** Use 24-hour `HH:MM` and list every day the business opens; a day left out by mistake can read as closed. For overnight hours, holidays and one-off closures, follow the search engine's current guidance on hours.
 - **One block site-wide.** A branch's markup copied to every page of the site points every page at one place.
 
 ## Validate
 
-1. Run the page through the search engine's rich results test and through the schema.org markup validator. Fix every error; read every warning.
+1. Run the page through the schema.org markup validator, and through the search engine's rich results test where it supports the type. Fix every error; read every warning. A missing street address on a service area block may raise a warning; that is expected when the address is hidden on purpose.
 2. Paste the JSON into a JSON parser to catch commas and quotes.
 3. Check that coordinates point to the entrance on a map.
-4. After deployment, use the search console's enhancement reports, if available, to watch for new errors.
+4. After deployment, use the search console's URL inspection on the page to confirm the live version shows the markup. Search consoles do not report on every structured data type, so do not assume silence means it is fine; re-test after each site release.
 
 ## Ask before acting
 

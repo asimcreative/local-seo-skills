@@ -1,12 +1,12 @@
 ---
 name: review-response-writing
-description: Drafts public owner replies to customer reviews (glowing, mixed, angry, unfair or about a private matter) that thank, fix what can be fixed, protect customer privacy and read well to future customers, plus a triage order and a reply log. Use when someone asks "how do I reply to a bad review", "respond to this Google review", "review response templates", "a customer left a 1 star review", or "should I reply to every review".
+description: Drafts public owner replies to customer reviews (glowing, mixed, angry, unfair, possibly fake or about a private matter) that thank, fix what can be fixed, protect customer privacy and read well to future customers, plus a triage order and a reply log. Use when someone asks "how do I reply to a bad review", "respond to this Google review", "review response templates", "a customer left a 1 star review", "reply to a fake review" or "should I reply to every review".
 license: MIT
 ---
 
-# Review Response Writing
+# How to Respond to Google Reviews, Including Bad and Fake Reviews
 
-An owner reply is written for two readers: the reviewer, and the many future customers who will read the exchange while deciding. A calm, specific reply to a harsh review often wins more trust than the review loses. A defensive one does the reverse and stays public for years. This skill drafts replies the owner can post with small edits.
+An owner reply is written for two readers: the reviewer, and the many future customers who will read the exchange while deciding. A calm, specific reply to a harsh review can win back much of the trust the review costs. A defensive one does the reverse and stays public for years. This skill drafts replies the owner can post with small edits.
 
 ## Triage before writing
 
